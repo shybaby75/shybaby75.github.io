@@ -12,45 +12,53 @@
 <meta property="og:description" content="Most list words can be sounded out. A small group are heart words. Phonics is the engine. A current kindergarten teacher explains it in plain language.">
 <meta property="og:url" content="https://smartsproutslearning.com/sight-words-vs-phonics/">
 <style>
-:root{--pink:#ff6b9d;--pinksoft:#ffe3ee;--mint:#3ec6a7;--mintsoft:#dcf7ef;--sun:#ffb703;--sunsoft:#fff3d6;--lav:#8b7fd9;--lavsoft:#ece9fb;--sky:#4dabf7;--ink:#3d3350;--paper:#fffafc}
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@600;700;800&display=swap');
 *{box-sizing:border-box}
-body{margin:0;font-family:ui-rounded,"SF Pro Rounded","Segoe UI",system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65;font-size:1.06rem}
-.wrap{max-width:760px;margin:0 auto;padding:0 20px 48px}
-header.site{background:linear-gradient(135deg,var(--pinksoft),var(--sunsoft) 55%,var(--mintsoft));border-bottom:4px solid var(--pink);padding:28px 20px 22px;text-align:center}
-header.site .sprout{font-size:2.2rem}
-header.site p.brand{margin:2px 0 0;font-weight:800;letter-spacing:.04em;color:var(--pink);text-transform:uppercase;font-size:.85rem}
-nav.main{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:16px 0 0}
-nav.main a{background:#fff;border:2px solid var(--pink);color:var(--ink);border-radius:999px;padding:6px 14px;text-decoration:none;font-weight:700;font-size:.92rem}
-nav.main a:hover{background:var(--pink);color:#fff}
-h1{font-size:2rem;line-height:1.2;margin:26px 0 10px}
-h2{font-size:1.45rem;line-height:1.25;margin:34px 0 10px;color:#5b2a86}
-h3{font-size:1.12rem;margin:20px 0 6px}
-p{margin:10px 0}
-.lede{font-size:1.15rem}
-.card{border-radius:18px;padding:18px 20px;margin:16px 0;border:2px solid transparent}
-.card.pink{background:var(--pinksoft);border-color:var(--pink)}
-.card.mint{background:var(--mintsoft);border-color:var(--mint)}
-.card.sun{background:var(--sunsoft);border-color:var(--sun)}
-.card.lav{background:var(--lavsoft);border-color:var(--lav)}
-.card h3{margin-top:0}
-.btn{display:inline-block;background:var(--pink);color:#fff;font-weight:800;text-decoration:none;padding:12px 22px;border-radius:999px;margin:8px 0}
-.btn:hover{background:#e7548a}
-.btn.mint{background:var(--mint)}.btn.mint:hover{background:#2ea88c}
-table{border-collapse:collapse;width:100%;margin:14px 0;background:#fff;border-radius:14px;overflow:hidden}
-th,td{border:1px solid #e8dff2;padding:10px 12px;text-align:left;vertical-align:top}
-th{background:var(--lavsoft)}
-ol.steps li,ul.tight li{margin:6px 0}
-.byline{background:#fff;border:2px dashed var(--lav);border-radius:16px;padding:14px 18px;margin:30px 0;font-size:.98rem}
-footer.site{border-top:3px solid var(--sun);margin-top:40px;padding-top:16px;font-size:.92rem;color:#6b6180}
+body{margin:0;font-family:"Nunito","Comic Sans MS","Chalkboard SE",ui-rounded,system-ui,sans-serif;color:#2e2a4f;background:#fdfcf9;line-height:1.6;font-size:1.05rem}
+h1,h2,h3,.logo,.btn{font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",ui-rounded,sans-serif}
 a{color:#b03072}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:14px 22px;background:#fff;flex-wrap:wrap;gap:10px}
+.logo{font-size:1.55rem;font-weight:800;line-height:1}
+.logo small{display:block;font-size:.62rem;letter-spacing:.42em;color:#8a84a3;font-family:"Nunito",sans-serif;font-weight:800;margin-top:2px;text-transform:uppercase}
+.logo .a{color:#7a4fd0}.logo .b{color:#f0563a}.logo .c{color:#f5a623}.logo .d{color:#2e9e5b}.logo .e{color:#2f7fd0}
+nav.top{display:flex;gap:18px;flex-wrap:wrap}
+nav.top a{color:#2e2a4f;text-decoration:none;font-weight:800;font-size:.82rem;letter-spacing:.05em;text-transform:uppercase}
+nav.top a:hover{color:#f0563a}
+.hero{background:#e9f1f7;position:relative;padding:34px 22px 44px;overflow:hidden}
+.hero-in{max-width:880px;margin:0 auto;display:flex;gap:26px;align-items:center;flex-wrap:wrap;position:relative;z-index:2}
+.hero-txt{flex:1 1 320px}
+.hero-txt h1{font-size:2.2rem;line-height:1.14;margin:0 0 12px;color:#232049}
+.hero-txt .lede{margin:0;color:#454166}
+.hero-art{flex:1 1 260px;max-width:350px;margin:0 auto;position:relative}
+.hero-art .frame{background:#fff;border-radius:46% 54% 52% 48%/42% 46% 54% 58%;padding:12px;position:relative;z-index:2}
+.hero-art img{width:100%;height:250px;object-fit:cover;display:block;border-radius:44% 56% 50% 50%/40% 44% 56% 60%}
+.hero-art .shapes{position:absolute;inset:-14px;z-index:1}
+.wave{display:block;width:100%;height:38px;margin-top:-1px}
+.wrap{max-width:880px;margin:0 auto;padding:10px 22px 42px}
+h2{font-size:1.5rem;line-height:1.25;margin:34px 0 10px;color:#232049}
+h3{font-size:1.15rem;margin:20px 0 6px;color:#232049}
+p{margin:10px 0}
+.lede{font-size:1.13rem}
+.btn{display:inline-block;background:#f0563a;color:#fff;font-weight:800;text-decoration:none;padding:12px 22px;border-radius:10px;font-size:.98rem;box-shadow:0 4px 0 #c93f24;margin:8px 0}
+.btn.green{background:#2e9e5b;box-shadow:0 4px 0 #1f7040}
+.card{border-radius:22px;padding:18px 20px;margin:18px 0;position:relative;overflow:hidden}
+.card.peach{background:#fdeee6}.card.minty{background:#e4f4ec}.card.sunny{background:#fdf3d8}.card.skyy{background:#e3effc}
+.card h3{margin-top:0}
+table{border-collapse:separate;border-spacing:0;width:100%;margin:14px 0;background:#fff;border-radius:16px;overflow:hidden;border:2px solid #e3effc}
+th,td{padding:10px 12px;text-align:left;vertical-align:top}
+th{background:#e3effc;color:#232049;font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",ui-rounded,sans-serif}
+td{border-top:1px solid #eef2f7}
+ul.tight li,ol.steps li{margin:6px 0}
+.byline{background:#fdf3d8;border:2.5px dashed #f5a623;border-radius:20px;padding:16px 20px;margin:30px 0}
+footer{text-align:center;font-size:.92rem;color:#8a84a3;padding:10px 0 6px;font-weight:700}
+footer p{margin:6px 0}
 .small{font-size:.93rem;color:#6b6180}
 </style>
 </head>
 <body>
-<header class="site">
-  <div class="sprout" aria-hidden="true">🌱</div>
-  <p class="brand">Smart Sprouts Learning</p>
-  <nav class="main" aria-label="Main">
+<header class="top">
+  <div class="logo" aria-label="Smart Sprouts Learning"><span aria-hidden="true">🌱 </span><span class="a">S</span><span class="b">m</span><span class="c">a</span><span class="d">r</span><span class="e">t</span> <span class="b">S</span><span class="d">p</span><span class="a">r</span><span class="c">o</span><span class="e">u</span><span class="b">t</span><span class="d">s</span><small>Learning</small></div>
+  <nav class="top" aria-label="Main">
     <a href="/">Home</a>
     <a href="/morning-routine-chart/">Morning Routine Chart</a>
     <a href="/sight-words-vs-phonics/">Sight Words vs. Phonics</a>
@@ -58,10 +66,21 @@ a{color:#b03072}
   </nav>
 </header>
 
-<main class="wrap">
+<section class="hero">
+<div class="hero-in">
+<div class="hero-txt">
 <h1>Sight Words vs. Phonics: What Your Child's Teacher Wants You to Know</h1>
 <p class="lede">Here's the short version: it's not really "versus." <strong>Phonics</strong> is how your child learns to read words they've never seen before — by connecting letters to sounds and blending those sounds together. <strong>"Sight words"</strong> are simply the common words (like <em>the</em>, <em>said</em>, and <em>my</em>) that schools ask children to recognize quickly. What most parents are never told is this: <strong>most words on that sight-word list can actually be sounded out</strong> once a child knows the letter sounds — and only a small group of words have a tricky part that truly has to be memorized. Those are the ones I call <strong>heart words</strong>, because you learn them "by heart."</p>
+</div>
+<div class="hero-art">
+<svg class="shapes" viewBox="0 0 340 300" aria-hidden="true"><path d="M30 60 C 10 130, 40 210, 90 250 C 60 180, 60 110, 30 60Z" fill="#7ac74f"/><path d="M250 8 C 310 20, 336 70, 330 120 C 290 90, 260 50, 250 8Z" fill="#f0563a"/><path d="M286 150 C 330 160, 340 210, 322 252 C 296 224, 286 190, 286 150Z" fill="#f5a623"/><path d="M20 226 C 60 210, 96 226, 110 258 C 70 272, 34 258, 20 226Z" fill="#7a4fd0"/><path d="M170 262 C 210 240, 262 248, 286 272 C 240 292, 196 288, 170 262Z" fill="#2f7fd0"/><path d="M170 22 C 196 44, 200 74, 188 100 C 160 84, 152 48, 170 22Z" fill="#f27ba7"/></svg>
+<div class="frame"><img src="../assets/reading-home.jpg" alt="A woman reading a picture book with a young girl"></div>
+</div>
+</div>
+</section>
+<svg class="wave" viewBox="0 0 1200 38" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 H1200 V10 C 900 38, 700 0, 420 14 C 240 23, 90 30, 0 16 Z" fill="#e9f1f7"/></svg>
 
+<main class="wrap">
 <h2>Sight words vs. phonics, side by side</h2>
 <table>
   <thead>
@@ -104,7 +123,7 @@ a{color:#b03072}
 <h2>Why schools are changing how they teach this</h2>
 <p>If your child's word list looks different from what you remember — or if the leveled "guess from the picture" books disappeared — that's the science of reading arriving in your child's classroom. Decades of reading research point the same way: children learn to read by connecting sounds to letters, not by memorizing word shapes or guessing from pictures and context. (Reading Rockets, the national literacy resource funded through the U.S. Department of Education, lays out the same five building blocks — phonemic awareness, phonics, fluency, vocabulary, and comprehension — that guide my classroom.) Guessing feels faster in September. Decoding is what still works in third grade.</p>
 
-<div class="card lav">
+<div class="card peach">
   <h3>💗 Heart words: the small list that really does need memorizing</h3>
   <p>When you practice the school's word list, sort it into two piles. <strong>Pile 1 — sound-it-out words</strong> (<em>it, in, can, run, and, am</em>): don't drill these as flashcards; let your child decode them in books. <strong>Pile 2 — heart words</strong> (<em>the, said, was, of, you, my</em>): these have a letter or two that doesn't play by the rules yet. Name the tricky part out loud — "In <em>said</em>, the <em>s</em> and <em>d</em> say their sounds, but <em>ai</em> is the tricky part — it says /e/. We learn that part by heart." Two minutes on the tricky part beats twenty minutes of flashcard flipping.</p>
 </div>
@@ -120,7 +139,7 @@ a{color:#b03072}
 
 <h2>The best practice book is one your child can actually read</h2>
 <p>All of this clicks fastest with a <strong>decodable book</strong> — a book written with only the letter patterns your child has learned, so every word is fair game for sounding out. I made one for exactly this stage: <strong>Pam and Max</strong>, a free decodable comic built on short-a words, is in my Free Library.</p>
-<p><a class="btn mint" href="/free-library/pam-and-max-decodable-comic.pdf">⬇ Download Pam and Max — Free Decodable Comic (PDF)</a></p>
+<p><a class="btn green" href="/free-library/pam-and-max-decodable-comic.pdf">⬇ Download Pam and Max — Free Decodable Comic (PDF)</a></p>
 <p>Read it together like this: your child reads, you coach with the steps above, and you celebrate the sounding-out — even when it's slow. Slow decoding today is fast reading next year.</p>
 
 <h2>Keep reading</h2>
@@ -136,6 +155,7 @@ a{color:#b03072}
 
 <footer class="site">
   <p>🌱 Smart Sprouts Learning · smartsproutslearning.com · <a href="/free-library/pam-and-max-decodable-comic.pdf">Pam and Max, free decodable comic (PDF)</a></p>
+<p class="photo-credits" style="font-size:.78rem;opacity:.72;margin-top:12px;line-height:1.5">Photos: Oscar del Pozo / European Commission Audiovisual Service (<a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a>) &middot; MIKI Yoshihito (<a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a>) &middot; Juliana Mar&iacute;a Villa (<a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a>) &middot; Beat Ruest (<a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>) &mdash; via Wikimedia Commons</p>
 </footer>
 </main>
 </body>
