@@ -14,58 +14,89 @@
 <meta name="robots" content="index,follow">
 <meta name="google-site-verification" content="0qPj6W8YQ7i4sN7r9G6uL2Ytq4u3e4g9X2W1T8R6Q">
 <style>
-:root{--sun:#ffcf4d;--lav:#b79cff;--sky:#9fd8ff;--paper:#fffaf2;--ink:#3d3350;--green:#3fae8a;--rose:#ff8fb0;--orange:#ff9e5e}
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@600;700;800&display=swap');
 *{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:1.05rem/1.65 "Trebuchet MS","Segoe UI",Verdana,sans-serif}
-a{color:#5b2a86;text-decoration-thickness:2px}
-header.site{background:linear-gradient(135deg,#ffe36e,#ff9e5e 45%,#ff8fb0);padding:22px 16px;text-align:center;border-bottom:5px solid #fff}
-header.site .brand{font-weight:900;font-size:1.25rem;letter-spacing:.04em;text-transform:uppercase}
-header.site .tag{margin:2px 0 0;font-weight:700;opacity:.85}
-nav.main{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:12px;background:#fff;border-bottom:2px solid #eee}
-nav.main a{padding:7px 13px;border-radius:999px;background:#f3ecff;font-weight:700;text-decoration:none}
-nav.main a[aria-current="page"]{background:#5b2a86;color:#fff}
-.wrap{max-width:760px;margin:0 auto;padding:0 18px 56px}
-.breadcrumb{font-size:.9rem;margin:18px 0 0}
-h1{font-size:2.05rem;line-height:1.18;margin:14px 0 6px}
-.byline{color:#6b5f7a;margin:0 0 18px}
-.lede{font-size:1.18rem}
-h2{font-size:1.45rem;line-height:1.25;margin:34px 0 8px;color:#5b2a86}
-h3{font-size:1.12rem;margin:20px 0 6px}
+body{margin:0;font-family:"Nunito","Comic Sans MS","Chalkboard SE",ui-rounded,system-ui,sans-serif;color:#2e2a4f;background:#fdfcf9;line-height:1.6;font-size:1.05rem}
+h1,h2,h3,.logo,.btn{font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",ui-rounded,sans-serif}
+a{color:#5b2a86}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:14px 22px;background:#fff;flex-wrap:wrap;gap:10px}
+.logo{font-size:1.55rem;font-weight:800;line-height:1}
+.logo small{display:block;font-size:.62rem;letter-spacing:.42em;color:#8a84a3;font-family:"Nunito",sans-serif;font-weight:800;margin-top:2px;text-transform:uppercase}
+.logo .a{color:#7a4fd0}.logo .b{color:#f0563a}.logo .c{color:#f5a623}.logo .d{color:#2e9e5b}.logo .e{color:#2f7fd0}
+header.top .tag{margin:4px 0 0;font-weight:700;color:#8a84a3;font-size:.9rem}
+nav.top{display:flex;gap:18px;flex-wrap:wrap}
+nav.top a{color:#2e2a4f;text-decoration:none;font-weight:800;font-size:.82rem;letter-spacing:.05em;text-transform:uppercase}
+nav.top a:hover{color:#f0563a}
+nav.top a[aria-current="page"]{color:#f0563a;text-decoration:underline}
+.hero{background:#e9f1f7;position:relative;padding:34px 22px 44px;overflow:hidden}
+.hero-in{max-width:880px;margin:0 auto;display:flex;gap:26px;align-items:center;flex-wrap:wrap;position:relative;z-index:2}
+.hero-txt{flex:1 1 320px}
+.hero-txt h1{font-size:2.2rem;line-height:1.14;margin:0 0 12px;color:#232049}
+.hero-txt .lede{margin:0;color:#454166}
+.hero-art{flex:1 1 260px;max-width:350px;margin:0 auto;position:relative}
+.hero-art .frame{background:#fff;border-radius:46% 54% 52% 48%/42% 46% 54% 58%;padding:12px;position:relative;z-index:2}
+.hero-art img{width:100%;height:250px;object-fit:cover;display:block;border-radius:44% 56% 50% 50%/40% 44% 56% 60%}
+.hero-art .shapes{position:absolute;inset:-14px;z-index:1}
+.wave{display:block;width:100%;height:38px;margin-top:-1px}
+.wrap{max-width:880px;margin:0 auto;padding:10px 22px 42px}
+.breadcrumb{font-size:.9rem;margin:0 0 10px}
+.byline{color:#6b5f7a;margin:0 0 12px;font-size:.98rem}
+h2{font-size:1.5rem;line-height:1.25;margin:34px 0 10px;color:#232049}
+h3{font-size:1.15rem;margin:20px 0 6px;color:#232049}
 p{margin:10px 0}
-.card{border-radius:18px;padding:18px 20px;margin:22px 0}
-.card.mint{background:#dcf7e8;border:2px solid var(--green)}
-.card.pink{background:#ffe3ee;border:2px solid var(--rose)}
+.lede{font-size:1.13rem}
+.btn{display:inline-block;background:#f0563a;color:#fff;font-weight:800;text-decoration:none;padding:12px 22px;border-radius:10px;font-size:.98rem;box-shadow:0 4px 0 #c93f24;margin:8px 0}
+.btn.green{background:#2e9e5b;box-shadow:0 4px 0 #1f7040}
+.card{border-radius:22px;padding:18px 20px;margin:18px 0;position:relative;overflow:hidden}
+.card.peach{background:#fdeee6}.card.minty{background:#e4f4ec}.card.sunny{background:#fdf3d8}.card.skyy{background:#e3effc}
 .card h3{margin-top:0}
+.card h2{margin-top:0}
 .checklist{list-style:none;padding:0}
 .checklist li{padding:8px 0 8px 30px;position:relative}
-.checklist li:before{content:"\2713";position:absolute;left:0;color:var(--green);font-weight:900}
+.checklist li:before{content:"\2713";position:absolute;left:0;color:#2e9e5b;font-weight:900}
 .relax{list-style:none;padding:0}
 .relax li{padding:8px 0 8px 30px;position:relative}
-.relax li:before{content:"\2717";position:absolute;left:2px;color:var(--rose);font-weight:900}
+.relax li:before{content:"\2717";position:absolute;left:2px;color:#f0563a;font-weight:900}
 .steps{padding-left:22px}
 .steps li{margin:6px 0}
 .next{margin-top:34px}
-footer.site{margin-top:44px;padding:22px 16px 30px;border-top:2px solid #eee;text-align:center;color:#6b5f7a;font-size:.92rem;background:#fff}
+footer{text-align:center;font-size:.92rem;color:#8a84a3;padding:10px 20px 30px;font-weight:700}
+.small{font-size:.93rem;color:#6b6180}
 </style>
 </head>
 <body>
-<header class="site">
-<div class="brand">🌱 Smart Sprouts Learning</div>
-<p class="tag">Playful learning for little learners</p>
+<header class="top">
+  <div>
+    <div class="logo" aria-label="Smart Sprouts Learning"><span aria-hidden="true">🌱 </span><span class="a">S</span><span class="b">m</span><span class="c">a</span><span class="d">r</span><span class="e">t</span> <span class="b">S</span><span class="d">p</span><span class="a">r</span><span class="c">o</span><span class="e">u</span><span class="b">t</span><span class="d">s</span><small>Learning</small></div>
+    <p class="tag">Playful learning for little learners</p>
+  </div>
+  <nav class="top" aria-label="Main navigation">
+    <a href="/">Home</a>
+    <a href="/kindergarten-readiness/" aria-current="page">Kindergarten Readiness</a>
+    <a href="/morning-routine-chart/">Morning Routine Chart</a>
+    <a href="/#free-library">Free Printables</a>
+    <a href="/about/">About</a>
+  </nav>
 </header>
-<nav class="main" aria-label="Main navigation">
-<a href="/">Home</a>
-<a href="/kindergarten-readiness/" aria-current="page">Kindergarten Readiness</a>
-<a href="/morning-routine-chart/">Morning Routine Chart</a>
-<a href="/free-printables/">Free Printables</a>
-<a href="/about/">About</a>
-</nav>
-<main class="wrap">
-<article>
+
+<section class="hero">
+<div class="hero-in">
+<div class="hero-txt">
 <p class="breadcrumb"><a href="/">Home</a> › Kindergarten Readiness</p>
 <h1>What Does a Child Actually Need to Know Before Kindergarten? (A Kindergarten Teacher's Honest List)</h1>
 <p class="byline">By Shilo Hinton, kindergarten teacher · December 2026 · 5-minute read</p>
 <p class="lede">A child does not need to read before kindergarten. They do need to separate from a caregiver, follow two-step directions, ask for help, and sit for a short group activity. Everything else is a bonus.</p>
+</div>
+<div class="hero-art">
+<svg class="shapes" viewBox="0 0 340 300" aria-hidden="true"><path d="M30 60 C 10 130, 40 210, 90 250 C 60 180, 60 110, 30 60Z" fill="#7ac74f"/><path d="M250 8 C 310 20, 336 70, 330 120 C 290 90, 260 50, 250 8Z" fill="#f0563a"/><path d="M286 150 C 330 160, 340 210, 322 252 C 296 224, 286 190, 286 150Z" fill="#f5a623"/><path d="M20 226 C 60 210, 96 226, 110 258 C 70 272, 34 258, 20 226Z" fill="#7a4fd0"/><path d="M170 262 C 210 240, 262 248, 286 272 C 240 292, 196 288, 170 262Z" fill="#2f7fd0"/><path d="M170 22 C 196 44, 200 74, 188 100 C 160 84, 152 48, 170 22Z" fill="#f27ba7"/></svg>
+<div class="frame"><img src="../assets/backpack.jpg" alt="A young girl wearing her new backpack in her school hallway on the first day of school"></div>
+</div>
+</div>
+</section>
+<svg class="wave" viewBox="0 0 1200 38" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 H1200 V10 C 900 38, 700 0, 420 14 C 240 23, 90 30, 0 16 Z" fill="#e9f1f7"/></svg>
+
+<main class="wrap">
+<article>
 <p>Every spring, parents ask me the same worried question: “Is my child ready for kindergarten?” After years in a kindergarten classroom, here is my honest answer — the list is shorter, and kinder, than most people think. If your child can do most of the things in Bucket 1 below, they are ready. Buckets 2 and 3 are nice to have, and we teach them at school.</p>
 <h2>Bucket 1: The things that actually matter</h2>
 <ul class="checklist">
@@ -88,7 +119,7 @@ footer.site{margin-top:44px;padding:22px 16px 30px;border-top:2px solid #eee;tex
 <li>Holding a pencil and scissors with a developing grip.</li>
 </ul>
 <h2>Bucket 3: Stop worrying about this</h2>
-<div class="card mint">
+<div class="card minty">
 <p>These are the things parents stress about most — and they are the things we teach, patiently, in kindergarten.</p>
 <ul class="relax">
 <li>Reading fluently before school starts.</li>
@@ -110,7 +141,7 @@ footer.site{margin-top:44px;padding:22px 16px 30px;border-top:2px solid #eee;tex
 <li><strong>Day 8–10:</strong> Practice writing the letters in their name — in playdough, sand, or with crayons.</li>
 <li><strong>Day 11–14:</strong> Practice the morning routine: shoes on, bag packed, goodbye at the door — then a fun outing.</li>
 </ol>
-<div class="card pink">
+<div class="card peach">
 <h2>Is your little one ready for January? My January Readiness Check is coming.</h2>
 <p>I'm putting together a simple January Readiness pack for PreK and kindergarten families — the exact skills I check in my own classroom when we come back from break: letter sounds, number sense to 10, name writing, scissor and pencil grip, and the routines that make mornings smoother. Before I finish it, I want to make sure I'm building what you actually need. Join the waitlist, tell me your child's age, and I'll send you a free January routine chart when the pack is ready.</p>
    <p><strong>Bronze $4.99</strong> — the readiness checklist + printable practice pages · <strong>Silver $9.99</strong> — Bronze + routine charts + a 2-week practice plan · <strong>Gold $14.99</strong> — Silver + a sampler of my January Winter Sub Plans + a parent Q&amp;A note</p>
@@ -140,11 +171,12 @@ footer.site{margin-top:44px;padding:22px 16px 30px;border-top:2px solid #eee;tex
 <h2>Keep reading</h2>
 <ul class="next">
 <li><a href="/morning-routine-chart/">A Morning Routine Chart That Actually Works</a></li>
-<li><a href="/free-printables/">Free printables for kindergarten readiness</a></li>
+<li><a href="/#free-library">Free printables for kindergarten readiness</a></li>
 <li><a href="/about/">About Smart Sprouts Learning</a></li>
 </ul>
 </article>
 </main>
-<footer class="site">© 2026 Smart Sprouts Learning · <a href="/about/">About Shilo</a> · <a href="/free-printables/">Free Printables</a></footer>
+<footer class="site">© 2026 Smart Sprouts Learning · <a href="/about/">About Shilo</a> · <a href="/#free-library">Free Printables</a><p class="photo-credits" style="font-size:.78rem;opacity:.72;margin-top:12px;line-height:1.5">Photos: Oscar del Pozo / European Commission Audiovisual Service (<a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a>) &middot; MIKI Yoshihito (<a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a>) &middot; Juliana Mar&iacute;a Villa (<a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a>) &middot; Beat Ruest (<a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>) &mdash; via Wikimedia Commons</p>
+</footer>
 </body>
 </html>
